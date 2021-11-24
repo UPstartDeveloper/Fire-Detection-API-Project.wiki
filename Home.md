@@ -1,0 +1,3 @@
+# Welcome to the Fire Detection API Project wiki!
+
+If you are a student learning more about Deep Learning and/or MLOps, please be sure to see the instructions in `project/PROJECT.md`. Also, you can use this [video](https://youtu.be/LpkFa5EtJR4) when making the GitHub release, and [these slides](https://docs.google.com/presentation/d/1KLlJM0yXt9sa7zXRUKyx2Ot0DmVITEJViJnQbXHii-w/edit?usp=sharing) when you're ready to deploy.
